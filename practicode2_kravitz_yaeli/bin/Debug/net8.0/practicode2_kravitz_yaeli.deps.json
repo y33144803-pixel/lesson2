@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "practicode2_kravitz_yaeli/1.0.0": {
+        "runtime": {
+          "practicode2_kravitz_yaeli.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "practicode2_kravitz_yaeli/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

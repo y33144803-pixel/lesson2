@@ -1,0 +1,14 @@
+C:\Users\user1\Documents\יעלי\סמינר\תכנות\שנה ב\practicode\practicode2_kravitz_yaeli\practicode2_kravitz_yaeli\obj\Debug\net8.0\practicode2_kravitz_yaeli.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user1\Documents\יעלי\סמינר\תכנות\שנה ב\practicode\practicode2_kravitz_yaeli\practicode2_kravitz_yaeli\obj\Debug\net8.0\practicode2_kravitz_yaeli.AssemblyInfoInputs.cache
+C:\Users\user1\Documents\יעלי\סמינר\תכנות\שנה ב\practicode\practicode2_kravitz_yaeli\practicode2_kravitz_yaeli\obj\Debug\net8.0\practicode2_kravitz_yaeli.AssemblyInfo.cs
+C:\Users\user1\Documents\יעלי\סמינר\תכנות\שנה ב\practicode\practicode2_kravitz_yaeli\practicode2_kravitz_yaeli\obj\Debug\net8.0\practicode2_kravitz_yaeli.csproj.CoreCompileInputs.cache
+C:\Users\user1\Documents\יעלי\סמינר\תכנות\שנה ב\practicode\practicode2_kravitz_yaeli\practicode2_kravitz_yaeli\bin\Debug\net8.0\practicode2_kravitz_yaeli.exe
+C:\Users\user1\Documents\יעלי\סמינר\תכנות\שנה ב\practicode\practicode2_kravitz_yaeli\practicode2_kravitz_yaeli\bin\Debug\net8.0\practicode2_kravitz_yaeli.deps.json
+C:\Users\user1\Documents\יעלי\סמינר\תכנות\שנה ב\practicode\practicode2_kravitz_yaeli\practicode2_kravitz_yaeli\bin\Debug\net8.0\practicode2_kravitz_yaeli.runtimeconfig.json
+C:\Users\user1\Documents\יעלי\סמינר\תכנות\שנה ב\practicode\practicode2_kravitz_yaeli\practicode2_kravitz_yaeli\bin\Debug\net8.0\practicode2_kravitz_yaeli.dll
+C:\Users\user1\Documents\יעלי\סמינר\תכנות\שנה ב\practicode\practicode2_kravitz_yaeli\practicode2_kravitz_yaeli\bin\Debug\net8.0\practicode2_kravitz_yaeli.pdb
+C:\Users\user1\Documents\יעלי\סמינר\תכנות\שנה ב\practicode\practicode2_kravitz_yaeli\practicode2_kravitz_yaeli\obj\Debug\net8.0\practicode2_kravitz_yaeli.dll
+C:\Users\user1\Documents\יעלי\סמינר\תכנות\שנה ב\practicode\practicode2_kravitz_yaeli\practicode2_kravitz_yaeli\obj\Debug\net8.0\refint\practicode2_kravitz_yaeli.dll
+C:\Users\user1\Documents\יעלי\סמינר\תכנות\שנה ב\practicode\practicode2_kravitz_yaeli\practicode2_kravitz_yaeli\obj\Debug\net8.0\practicode2_kravitz_yaeli.pdb
+C:\Users\user1\Documents\יעלי\סמינר\תכנות\שנה ב\practicode\practicode2_kravitz_yaeli\practicode2_kravitz_yaeli\obj\Debug\net8.0\practicode2_kravitz_yaeli.genruntimeconfig.cache
+C:\Users\user1\Documents\יעלי\סמינר\תכנות\שנה ב\practicode\practicode2_kravitz_yaeli\practicode2_kravitz_yaeli\obj\Debug\net8.0\ref\practicode2_kravitz_yaeli.dll
